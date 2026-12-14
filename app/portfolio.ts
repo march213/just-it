@@ -47,7 +47,7 @@ export const introduction: Story = {
       { name: 'Disney Pinnacle', href: 'https://disneypinnacle.com/' },
       ', and our React Native app.',
     ] },
-    'I like working on ideas while they’re still a little vague. I’ll usually build a version we can play with and see what questions come up.',
+    'Sometimes I start with a rough idea. Other times I pick up a teammate’s prototype. Either way, I lead the work through launch and use feedback from the first users to decide what to change.',
   ],
 }
 
