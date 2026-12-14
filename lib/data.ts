@@ -71,72 +71,60 @@ export const TESTIMONIALS: Testimonial[] = [
 
 /* ─── Stack ────────────────────────────────────────────────────────── */
 
-export const STACK: [string, string][] = [
-  ['Web',        'React, Next.js, TypeScript, TailwindCSS, XState, Apollo (GraphQL), TanStack Query, Nuqs'],
-  ['Mobile',     'React Native, Expo, performance tuning, micro-interactions, cross-platform UX'],
-  ['Product',    'UX simplification, prototyping \u2192 refinement, A/B testing, instrumentation, funnel thinking'],
-  ['Quality',    'Jest, React Testing Library, code reviews, pragmatic test strategy'],
-  ['Backend',    'Firebase/Firestore, serverless, API integrations'],
-  ['Leadership', 'Cross-functional collaboration, mentoring, stakeholder alignment, hackathons'],
-]
-
-/* ─── Jobs ─────────────────────────────────────────────────────────── */
+export const STACK = 'TypeScript, React, Next.js, React Native, Expo, Go, GraphQL, SQL, Mixpanel'
 
 export type Job = {
   company: string
   role: string
   dates: string
-  tags?: string[]
-  bullets: string[]
+  bullets: [highlight: string, detail: string][]
 }
 
 export const JOBS: Job[] = [
   {
     company: 'Dapper Labs',
-    role: 'Senior Software Engineer · Remote / Toronto',
+    role: 'Senior Software Engineer',
     dates: 'May 2022 – Present',
-    tags: ['TypeScript', 'React', 'Next.js', 'React Native (Expo)', 'GraphQL', 'XState', 'TailwindCSS', 'TanStack Query'],
     bullets: [
-      'Founding engineer on the team that built the shared platform powering NBA Top Shot, NFL ALL DAY, Dapper Market, Disney Pinnacle, and our React Native app.',
-      'Built marketplaces, onboarding, marketing pages, challenges, and leaderboards across Dapper’s collectibles products.',
-      'Led the marketplace revamp end-to-end — from blank-slate UX to shipping, then kept iterating.',
-      'Rebuilt FTUE onboarding: took conversion from ~0.4% to 1.6% by stripping friction at every step.',
+      ['Founding engineer on the platform team.', 'Built shared infrastructure for NBA Top Shot, NFL ALL DAY, Dapper Market, Disney Pinnacle, and a React Native app.'],
+      ['Led the marketplace redesign', 'for NBA Top Shot and NFL ALL DAY, from early prototypes to a shared checkout system for web and mobile.'],
+      ['Quadrupled first-time conversion', 'from roughly 0.4% to 1.6% by measuring where users left onboarding and simplifying those steps.'],
+      ['Led four product rollouts', 'and established criteria the team adopted for expanding access. Built an AI workflow to prepare dashboards and daily updates, then used early feedback and usage data to recommend next steps.'],
+      ['Built seven AI review tools for the team', 'to flag duplicate code, accessibility issues, missing analytics, and inconsistencies between web and mobile.'],
+      ['Gave operations control over featured content', 'by moving campaign settings to the server. The team can now change promotions without waiting for an app release.'],
     ],
   },
   {
     company: 'Lazer Technologies',
-    role: 'Senior Software Engineer · Toronto',
+    role: 'Senior Software Engineer',
     dates: 'Jul 2021 – May 2022',
     bullets: [
-      'React and React Native product engineering with high UX quality and tight product/design collaboration.',
+      ['Built web and mobile products', 'in React and React Native with product and design teams.'],
     ],
   },
   {
     company: 'Bunch',
     role: 'Full Stack Engineer',
     dates: 'Oct 2019 – Sep 2021',
-    tags: ['React Native', 'Redux Sagas', 'TypeScript', 'Jest/RTL', 'Firebase', 'Agora', 'Stream Chat'],
     bullets: [
-      'Led chat, feed, and video reaction features contributing to a 17% DAU increase.',
-      'Cut app loading from 7s to 3s through profiling and optimization. Shipped Snapchat OAuth integration.',
+      ['Cut app startup time from 7 seconds to 3', 'by profiling and optimizing the React Native app.'],
+      ['Led work on chat, the feed, and video reactions', 'that contributed to a 17% increase in daily active users.'],
     ],
   },
   {
     company: 'Axept Global',
-    role: 'Intermediate Frontend Engineer · Toronto',
+    role: 'Intermediate Frontend Engineer',
     dates: 'Dec 2017 – Oct 2019',
-    tags: ['React', 'React Native', 'Redux', 'CSS-in-JS', 'Firebase', 'Node.js'],
     bullets: [
-      'Led a 3-person team: travel insurance comparison tool in 6 months, then a similar platform in 4. Built the reusable boilerplate that made the second one faster.',
+      ['Led a team of three', 'that shipped a travel insurance comparison site in six months. Reusing the foundation I built, we delivered a second platform in four.'],
     ],
   },
   {
     company: 'Rocketbank',
-    role: 'Frontend Engineer · Moscow',
+    role: 'Frontend Engineer',
     dates: 'Apr 2017 – Dec 2017',
-    tags: ['React', 'Flow', 'PostCSS', 'Redux', 'Jest'],
     bullets: [
-      'Registration flow rebuild: 20% faster time-to-apply, 15% conversion increase.',
+      ['Rebuilt registration', 'so applicants could finish 20% faster. Conversion increased by 15%.'],
     ],
   },
 ]
