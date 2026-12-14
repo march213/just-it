@@ -59,7 +59,7 @@ export const highlights = [
   },
   {
     title: 'After launch',
-    text: 'We often roll out several features at once. I automated daily updates so everyone at the company can see how each one is performing.',
+    text: 'We often roll out several features at once. I automated daily updates so everyone at Dapper can see how each one is doing. I use drop-off data and user feedback to recommend what to improve next or when to roll the feature out more widely.',
   },
 ]
 
@@ -120,7 +120,7 @@ export const stories: Story[] = [
     blocks: [
       'With several features rolling out at once, I wanted anyone at Dapper to be able to follow each release. I set up analytics before launch. An AI skill I wrote builds a dashboard for each feature and automatically posts a daily update on usage and drop-off.',
       'For the four rollouts I took on, I proposed that we wait until at least half the test group had tried the feature before inviting more people. The team adopted that rule.',
-      'I bring the team a recommendation on whether to expand access or what to fix first.',
+      'If people keep dropping off at the same step, I look at their feedback to understand why. I recommend what to change and how we’ll know if it helped. If the feature meets our rollout criteria, I recommend opening it up to the next group.',
       { heading: 'Where people stop' },
       'When I rebuilt onboarding, I tracked where people left and simplified those steps. First-time conversion went from about 0.4% to 1.6%.',
     ],
