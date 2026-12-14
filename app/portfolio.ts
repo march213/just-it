@@ -34,7 +34,7 @@ export const introduction: Story = {
   title: 'How I lead as an engineer',
   company: 'Dapper Labs',
   context: '2022–present',
-  lead: 'I’m a senior software engineer at Dapper Labs, where I was one of the founding engineers on the platform team.',
+  lead: 'I’m a senior software engineer at Dapper Labs and one of the founding engineers on our platform team.',
   blocks: [
     { parts: [
       'The platform we built powers ',
@@ -55,13 +55,14 @@ export const stories: Story[] = [
   {
     slug: 'platform',
     label: 'Platform',
-    title: 'What four products should share',
+    title: 'What users should only have to learn once',
     company: 'Dapper Labs',
     context: 'Web & mobile',
-    lead: 'I started out building ways for basketball and football fans to collect digital cards. Later, I became one of the founding engineers on the team building the platform behind four marketplaces.',
+    lead: 'If you’ve finished one quest, you should already know how to finish the next one.',
     blocks: [
-      'One question came up again and again. What should work the same way everywhere, and what should each team control?',
-      'Take an auction. You can follow it on the web and check the result on your phone. When I brought auctions to React Native, I put the rules for deciding who won in one shared function. The website can animate the standings and the app can show a line of text. They’ll agree on the winner.',
+      'A quest is a challenge collectors complete to earn a reward. We had two kinds of quests, each with its own way to finish.',
+      'I’ve been bringing those experiences together. Both kinds of quests now use the same completion flow on web and mobile. The challenge changes, but the last step is familiar.',
+      'That’s how I decide what belongs in our shared libraries and components. When people can carry what they’ve learned from one part of the product to another, I want the next engineer to have that pattern ready to use.',
     ],
   },
   {
