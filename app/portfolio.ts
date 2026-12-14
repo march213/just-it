@@ -45,7 +45,7 @@ export const introduction: Story = {
       { name: 'Disney Pinnacle', href: 'https://disneypinnacle.com/' },
       ', and our React Native app.',
     ] },
-    'I lead projects from the first prototype through launch. Sometimes I build that first version. Sometimes a teammate hands me something they’ve been working on and I take it from there.',
+    'I lead projects through launch, whether I’m starting with a rough idea or picking up a teammate’s prototype.',
   ],
 }
 
