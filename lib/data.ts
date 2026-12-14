@@ -89,7 +89,7 @@ export const JOBS: Job[] = [
       ['Founding engineer on the platform team.', 'Built shared infrastructure for NBA Top Shot, NFL ALL DAY, Dapper Market, Disney Pinnacle, and a React Native app.'],
       ['Led the marketplace redesign', 'for NBA Top Shot and NFL ALL DAY, from early prototypes to a shared checkout system for web and mobile.'],
       ['Quadrupled first-time conversion', 'from roughly 0.4% to 1.6% by measuring where users left onboarding and simplifying those steps.'],
-      ['Led four product rollouts', 'and established criteria the team adopted for expanding access. Built an AI workflow to prepare dashboards and daily updates, then used early feedback and usage data to recommend next steps.'],
+      ['Led four product rollouts', 'and established criteria the team adopted for expanding access. Automated daily reporting with AI so everyone at Dapper could track how each feature performed.'],
       ['Automated routine code checks with AI', 'so agents can flag issues before peer review.'],
     ],
   },

@@ -59,7 +59,7 @@ export const highlights = [
   },
   {
     title: 'After launch',
-    text: 'I use an AI skill I wrote to build dashboards and post daily rollout updates. I read the feedback alongside the numbers and recommend what to fix or when to invite more people.',
+    text: 'We often roll out several features at once. I automated daily updates so everyone at the company can see how each one is performing.',
   },
 ]
 
@@ -118,7 +118,7 @@ export const stories: Story[] = [
     context: 'Release planning',
     lead: 'Every day during a rollout, I check who’s tried the feature, where people drop off, and what they’re telling us.',
     blocks: [
-      'I set up analytics before launch. An AI skill I wrote builds a dashboard for each rollout and posts a daily update so everyone on the team can follow along.',
+      'With several features rolling out at once, I wanted anyone at Dapper to be able to follow each release. I set up analytics before launch. An AI skill I wrote builds a dashboard for each feature and automatically posts a daily update on usage and drop-off.',
       'For the four rollouts I took on, I proposed that we wait until at least half the test group had tried the feature before inviting more people. The team adopted that rule.',
       'I bring the team a recommendation on whether to expand access or what to fix first.',
       { heading: 'Where people stop' },
