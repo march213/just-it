@@ -91,7 +91,6 @@ export const JOBS: Job[] = [
       ['Quadrupled first-time conversion', 'from roughly 0.4% to 1.6% by measuring where users left onboarding and simplifying those steps.'],
       ['Led four product rollouts', 'and established criteria the team adopted for expanding access. Built an AI workflow to prepare dashboards and daily updates, then used early feedback and usage data to recommend next steps.'],
       ['Built seven AI review tools for the team', 'to flag duplicate code, accessibility issues, missing analytics, and inconsistencies between web and mobile.'],
-      ['Gave operations control over featured content', 'by moving campaign settings to the server. The team can now change promotions without waiting for an app release.'],
     ],
   },
   {

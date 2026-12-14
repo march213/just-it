@@ -62,7 +62,6 @@ export const stories: Story[] = [
     blocks: [
       'One question came up again and again. What should work the same way everywhere, and what should each team control?',
       'Take an auction. You can follow it on the web and check the result on your phone. When I brought auctions to React Native, I put the rules for deciding who won in one shared function. The website can animate the standings and the app can show a line of text. They’ll agree on the winner.',
-      'For the operations team, the problem was almost the reverse. Changing which collectibles we featured meant waiting for an app release. I moved those choices into settings the team controls. They can now change the lineup and rearrange the page themselves.',
     ],
   },
   {
