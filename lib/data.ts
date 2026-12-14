@@ -1,7 +1,7 @@
-/* ─── Metric cards (AnimateNumber-friendly) ────────────────────────── */
+/* ─── Metric cards ────────────────────────── */
 
 export type Metric = {
-  /** Numeric part for AnimateNumber (e.g. 1.6) */
+  /** Numeric value (e.g. 1.6) */
   num: number
   /** Display suffix/prefix (e.g. '%', 's') */
   suffix: string
@@ -97,10 +97,10 @@ export const JOBS: Job[] = [
     dates: 'May 2022 – Present',
     tags: ['TypeScript', 'React', 'Next.js', 'React Native (Expo)', 'GraphQL', 'XState', 'TailwindCSS', 'TanStack Query'],
     bullets: [
-      'Built features across Dapper\u2019s collectibles products (NBA, NFL, Disney): marketplaces, onboarding, marketing pages, challenges, leaderboards.',
+      'Founding engineer on the team that built the shared platform powering NBA Top Shot, NFL ALL DAY, Dapper Market, Disney Pinnacle, and our React Native app.',
+      'Built marketplaces, onboarding, marketing pages, challenges, and leaderboards across Dapper’s collectibles products.',
       'Led the marketplace revamp end-to-end — from blank-slate UX to shipping, then kept iterating.',
       'Rebuilt FTUE onboarding: took conversion from ~0.4% to 1.6% by stripping friction at every step.',
-      'One of the founding engineers on the shared platform powering all Dapper products: common infrastructure, unified codebase, cross-brand theming.',
     ],
   },
   {

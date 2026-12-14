@@ -5,13 +5,10 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "postinstall": "bash scripts/install-motion-plus.sh"
+    "start": "next start"
   },
   "dependencies": {
-    "@ombre-ui/react": "^1.7.0",
     "@tailwindcss/postcss": "^4.2.1",
-    "motion": "^12.0.0",
     "next": "^16.1.6",
     "react": "^19.2.4",
     "react-dom": "^19.2.4"

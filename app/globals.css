@@ -10,14 +10,14 @@
 }
 
 @theme {
-  --font-display: var(--font-body), sans-serif;
-  --font-body: var(--font-body), sans-serif;
-  --font-mono: var(--font-body), sans-serif;
+  --font-display: var(--inter), sans-serif;
+  --font-body: var(--inter), sans-serif;
+  --font-mono: var(--inter), sans-serif;
 
-  --color-bg: #242424;
-  --color-ink: rgba(255, 255, 255, 0.9);
-  --color-accent: #c4b5fd;
-  --color-accent-w: #ddd6fe;
+  --color-bg: #fdfdfb;
+  --color-ink: #191917;
+  --color-accent: #ba350e;
+  --color-accent-w: #8c2708;
 }
 
 @layer base {
@@ -30,7 +30,7 @@
     min-height: 100dvh;
     background-color: var(--color-bg);
     color: var(--color-ink);
-    font-family: var(--font-body), sans-serif;
+    font-family: var(--inter), sans-serif;
   }
 }
 

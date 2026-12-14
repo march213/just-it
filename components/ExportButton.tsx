@@ -5,7 +5,7 @@ export default function ExportButton() {
     <button
       onClick={() => window.print()}
       className="
-        fixed top-7 right-7 z-50
+        cursor-pointer
         flex items-center gap-2
         font-mono text-[10px] tracking-[0.14em] uppercase
         text-accent

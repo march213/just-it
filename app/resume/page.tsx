@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import DynamicWebContent from '@/components/DynamicWebContent'
+import WebContent from '@/components/WebContent'
 import { STACK, JOBS } from '@/lib/data'
 
 export const metadata: Metadata = {
@@ -14,8 +14,7 @@ export const metadata: Metadata = {
 export default function ResumePage() {
   return (
     <>
-      {/* Client-only: shader, animations, web story view */}
-      <DynamicWebContent />
+      <WebContent />
 
       {/* ─── PRINT VIEW (SSR'd, always in DOM, visible only when printing) ─── */}
       <article className="hidden print:block font-body text-neutral-900 leading-normal">

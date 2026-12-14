@@ -1,22 +1,15 @@
 import type { Metadata } from 'next'
-import { Plus_Jakarta_Sans } from 'next/font/google'
-import DynamicShaderCanvas from '@/components/DynamicShaderCanvas'
+import localFont from 'next/font/local'
 import './globals.css'
 
 const SITE_URL = 'https://janemolodetskaya.com'
 
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  variable: '--font-body',
-  weight: ['300', '400', '500', '700'],
-  style: ['normal', 'italic'],
-  display: 'swap',
-})
+const sans = localFont({ src: './fonts/inter.woff2', weight: '100 900', variable: '--inter' })
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Jane Molodetskaya — Product Engineer',
+    default: 'Jane Molodetskaya — Senior Software Engineer',
     template: '%s | Jane Molodetskaya',
   },
   description:
@@ -40,14 +33,14 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: SITE_URL,
     siteName: 'Jane Molodetskaya',
-    title: 'Jane Molodetskaya — Product Engineer',
+    title: 'Jane Molodetskaya — Senior Software Engineer',
     description:
       'Product engineer with 8 years building at the intersection of product and design. React, Next.js, React Native.',
   },
   twitter: {
     card: 'summary_large_image',
     creator: '@march213_ya',
-    title: 'Jane Molodetskaya — Product Engineer',
+    title: 'Jane Molodetskaya — Senior Software Engineer',
     description:
       'Product engineer with 8 years building at the intersection of product and design.',
   },
@@ -98,12 +91,11 @@ const jsonLd = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className={jakarta.variable}>
+      <body className={sans.variable}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <DynamicShaderCanvas />
         {children}
       </body>
     </html>
