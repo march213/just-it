@@ -43,16 +43,16 @@ export default function Chapters() {
           <span className="flex flex-col tabular-nums motion-safe:transition-transform duration-200 ease-out" style={{ transform: `translateY(${-active * .9}em)` }}>
             {chapters.map((chapter, i) => <span key={chapter.slug}>{i+1}</span>)}
           </span>
-        </span><span className="text-[#fa491e]">.</span></span>
+        </span><span className="text-accent">.</span></span>
         <span className="hidden min-[480px]:block md:hidden text-sm font-medium">{chapters[active].label}</span>
         <div className="relative flex max-md:w-full min-[480px]:max-md:w-auto justify-between md:flex-col md:items-start">
-          <span aria-hidden className="absolute hidden md:flex items-center h-11 text-[#df4115] text-xl pointer-events-none motion-safe:transition-transform duration-200 ease-out"
+          <span aria-hidden className="absolute hidden md:flex items-center h-11 text-accent text-xl pointer-events-none motion-safe:transition-transform duration-200 ease-out"
             style={{transform: `translateY(${active * 2.75}rem)`}}>→</span>
           {chapters.map(({slug, label}, i) => <button key={slug} aria-label={label} aria-current={i===active ? 'location' : undefined}
             onClick={() => content.current!.children[i].scrollIntoView({
               behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
             })}
-            className="cursor-pointer text-[15px] h-11 min-w-11 max-[350px]:min-w-0 max-[350px]:flex-1 text-neutral-500 hover:text-black aria-[current=location]:text-[#ba350e] md:aria-[current=location]:text-black md:text-left motion-safe:transition-colors">
+            className="cursor-pointer text-[15px] h-11 min-w-11 max-[350px]:min-w-0 max-[350px]:flex-1 text-neutral-500 hover:text-black aria-[current=location]:text-accent md:aria-[current=location]:text-black md:text-left motion-safe:transition-colors">
             <span className={`inline-block md:w-9 tabular-nums ${active === i ? 'md:invisible underline underline-offset-4' : ''}`}>{number(i)}</span>
             <span className="hidden md:inline">{label}</span>
           </button>)}

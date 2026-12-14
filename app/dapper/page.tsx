@@ -15,6 +15,6 @@ export default function Dapper() {
       <h1 className="md:col-span-2 text-[clamp(2rem,4vw,5rem)] leading-none tracking-[-.055em]">Selected work at Dapper Labs</h1>
     </header>
     <Chapters />
-    <Link className="md:ml-[33.333%] inline-block py-3 text-(--accent)" href="/">← Back to portfolio</Link>
+    <Link className="md:ml-[33.333%] inline-block py-3 text-accent" href="/">← Back to portfolio</Link>
   </Folio>
 }

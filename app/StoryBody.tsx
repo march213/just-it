@@ -11,7 +11,7 @@ export default function StoryBody({ story }: { story: Story }) {
     if ('parts' in block) {
       return <p key={i} className="mt-5">{block.parts.map(part =>
         typeof part === 'string' ? part : <a key={part.href} href={part.href}
-          className="whitespace-nowrap underline decoration-current/30 underline-offset-4 hover:text-(--accent) hover:decoration-current focus-visible:text-(--accent)">{part.name}</a>
+          className="whitespace-nowrap underline decoration-current/30 underline-offset-4 hover:text-accent hover:decoration-current focus-visible:text-accent">{part.name}</a>
       )}</p>
     }
     if ('heading' in block) {

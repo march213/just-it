@@ -13,7 +13,7 @@ export default function ExportButton() {
         px-4 py-2.5 rounded-sm
         backdrop-blur-md
         transition-colors duration-200
-        hover:bg-accent/[0.14] hover:border-accent/40 hover:text-accent-w
+        hover:bg-accent/[0.14] hover:border-accent/40 hover:text-accent-hover
         print:hidden
       "
       aria-label="Export as PDF"

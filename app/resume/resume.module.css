@@ -24,7 +24,7 @@
   font-size: .9em;
   margin-top: .65em;
   font-style: normal;
-  color: #a7320f;
+  color: var(--color-accent);
 }
 .resume a:hover { text-decoration: underline; text-underline-offset: .2em; }
 .summary {
@@ -50,7 +50,7 @@
 .job span:last-child { margin-left: auto; }
 .resume ul { padding-left: 1.1em; list-style: disc; }
 .resume li { margin-top: .68em; text-wrap: pretty; }
-.resume li::marker { color: #ba350e; }
+.resume li::marker { color: var(--color-accent); }
 .resume dl { display: grid; grid-template-columns: auto 1fr; gap: .65em 1.5em; font-size: .9em; }
 @media screen and (max-width: 700px) {
   .job { display: grid; gap: .15em; }

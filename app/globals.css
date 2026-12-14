@@ -16,11 +16,21 @@
 
   --color-bg: #fdfdfb;
   --color-ink: #191917;
-  --color-accent: #ba350e;
-  --color-accent-w: #8c2708;
+  --color-accent: #203aff;
+  --color-accent-hover: #172bc7;
+  --color-highlight: #e0e6ff;
 }
 
 @layer base {
+  ::selection {
+    color: var(--color-ink);
+    background: var(--color-highlight);
+  }
+
+  :focus-visible {
+    outline-color: var(--color-accent);
+  }
+
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;

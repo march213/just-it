@@ -16,7 +16,7 @@ export default function Folio({ children, back = false }: { children: ReactNode;
     return () => clearInterval(timer)
   }, [])
 
-  return <main className="relative z-10 [--accent:#ba350e] [--surface:#f3f2ef] [--highlight:#ffe2d7] bg-[#fdfdfb] text-[#191917] [font-family:var(--inter)] px-[5vw] md:px-[3vw] pb-32 tracking-[-.03em] selection:bg-[#ffdbcc] [&_:focus-visible]:outline-offset-4 [&_a:hover]:underline underline-offset-4">
+  return <main className="relative z-10 [--surface:#f4f5fa] bg-[#fdfdfb] text-[#191917] [font-family:var(--inter)] px-[5vw] md:px-[3vw] pb-32 tracking-[-.03em] [&_:focus-visible]:outline-offset-4 [&_a:hover]:underline underline-offset-4">
     <header className="grid grid-cols-[1fr_auto_auto] md:grid-cols-6 gap-x-3 md:gap-0 pt-6 md:pt-8 pb-10 md:pb-[clamp(4rem,11svh,9rem)] text-[14px] md:text-[15px] leading-[1.22] [&_a]:min-h-11">
       {back ? <Link href="/" className="font-semibold">← Portfolio</Link> :
         <h1 className="font-semibold max-w-[12ch]">{profile.name}</h1>}
