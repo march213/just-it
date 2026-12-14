@@ -27,7 +27,7 @@ export default function Home() {
           <p className="md:col-span-3 max-w-[49ch] text-[clamp(1.05rem,1.35vw,1.5rem)] leading-[1.45] text-pretty">{text}</p>
         </article>)}
         <Link href="/dapper" className="group flex justify-between items-center py-7 gap-4 text-[clamp(1.45rem,2.35vw,3rem)] leading-tight tracking-[-.04em] text-[#203aff] hover:no-underline!">
-          Read about my time at Dapper Labs
+          See my work at Dapper Labs
           <span aria-hidden className="mr-1 motion-safe:transition-transform duration-150 ease-out motion-safe:group-hover:translate-x-1 motion-safe:group-focus-visible:translate-x-1">→</span>
         </Link>
       </div>
