@@ -19,7 +19,7 @@ const config: NextConfig = {
       { source: '/proto/home/resume', destination: '/resume', permanent: false },
       ...Object.entries(chapters).map(([slug, chapter]) => ({
         source: '/proto/home/studio/' + slug,
-        destination: '/#' + chapter,
+        destination: '/dapper#' + chapter,
         permanent: false,
       })),
     ]

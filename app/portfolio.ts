@@ -45,9 +45,23 @@ export const introduction: Story = {
       { name: 'Disney Pinnacle', href: 'https://disneypinnacle.com/' },
       ', and our React Native app.',
     ] },
-    'I lead projects through launch, whether I’m starting with a rough idea or picking up a teammate’s prototype.',
   ],
 }
+
+export const highlights = [
+  {
+    title: 'Working with AI',
+    text: 'I turned recurring code review feedback into seven AI skills the team can use. One has the agent look for existing components before it starts building. Another checks for differences between web and mobile.',
+  },
+  {
+    title: 'Leading projects',
+    text: 'I lead projects through launch, whether I start with a rough idea or a teammate’s prototype. On NBA Top Shot, we went from a designer’s 3D demo to our first group of collectors in three weeks.',
+  },
+  {
+    title: 'After launch',
+    text: 'I use an AI skill I wrote to build dashboards and post daily rollout updates. I read the feedback alongside the numbers and recommend what to fix or when to invite more people.',
+  },
+]
 
 export const stories: Story[] = [
   {
@@ -85,14 +99,16 @@ export const stories: Story[] = [
   },
   {
     slug: 'review',
-    label: 'Team',
-    title: 'Working with coding agents',
+    label: 'AI tools',
+    title: 'How I changed our AI workflow',
     context: 'Code review',
-    lead: 'A shared component only helps if the next person building a screen knows it exists. The same goes for a coding agent.',
+    lead: 'I kept leaving the same comment on AI-generated code, usually with a link to the component the agent had just rebuilt.',
     blocks: [
-      'I kept leaving the same comment in code reviews, usually with a link to the component the agent had just rebuilt.',
-      'I turned that comment into a skill. It asks the agent to look for existing components before writing any code.',
-      'I’ve shared seven of these skills with the team. One checks that we’re collecting the data we’ll need when we roll out a feature.',
+      'By then, the work was already done. I wanted the agent to find the original while it was still planning the change.',
+      'So I wrote a skill that asks the agent to go through our shared libraries first and list what it can reuse.',
+      { heading: 'What else could we catch earlier?' },
+      'I went through my review notes and turned those checks into seven skills. I shared them in our codebase so anyone on the team could use them. One looks at what changed and picks which reviews to run.',
+      'For a screen, I want to know if someone on a phone can do the same things as someone on the web. For a purchase, I want to know if we can actually see it in the dashboard.',
     ],
   },
   {
@@ -102,7 +118,7 @@ export const stories: Story[] = [
     context: 'Release planning',
     lead: 'Every day during a rollout, I check who’s tried the feature, where people drop off, and what they’re telling us.',
     blocks: [
-      'I set up analytics before launch. A skill I wrote builds the dashboard and posts a daily update for the team.',
+      'I set up analytics before launch. An AI skill I wrote builds a dashboard for each rollout and posts a daily update so everyone on the team can follow along.',
       'For the four rollouts I took on, I proposed that we wait until at least half the test group had tried the feature before inviting more people. The team adopted that rule.',
       'I bring the team a recommendation on whether to expand access or what to fix first.',
       { heading: 'Where people stop' },
