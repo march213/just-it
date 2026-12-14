@@ -51,7 +51,7 @@ export const introduction: Story = {
 export const highlights = [
   {
     title: 'Working with AI',
-    text: 'I turned recurring code review feedback into seven AI skills the team can use. One has the agent look for existing components before it starts building. Another checks for differences between web and mobile.',
+    text: 'I built our review standards into the team’s AI workflow so agents can catch common mistakes before the code reaches a reviewer.',
   },
   {
     title: 'Leading projects',
@@ -107,7 +107,7 @@ export const stories: Story[] = [
       'By then, the work was already done. I wanted the agent to find the original while it was still planning the change.',
       'So I wrote a skill that asks the agent to go through our shared libraries first and list what it can reuse.',
       { heading: 'What else could we catch earlier?' },
-      'I went through my review notes and turned those checks into seven skills. I shared them in our codebase so anyone on the team could use them. One looks at what changed and picks which reviews to run.',
+      'I turned the checks I kept making into skills the whole team can use. One looks at what changed and picks which reviews to run.',
       'For a screen, I want to know if someone on a phone can do the same things as someone on the web. For a purchase, I want to know if we can actually see it in the dashboard.',
     ],
   },

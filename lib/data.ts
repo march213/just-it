@@ -90,7 +90,7 @@ export const JOBS: Job[] = [
       ['Led the marketplace redesign', 'for NBA Top Shot and NFL ALL DAY, from early prototypes to a shared checkout system for web and mobile.'],
       ['Quadrupled first-time conversion', 'from roughly 0.4% to 1.6% by measuring where users left onboarding and simplifying those steps.'],
       ['Led four product rollouts', 'and established criteria the team adopted for expanding access. Built an AI workflow to prepare dashboards and daily updates, then used early feedback and usage data to recommend next steps.'],
-      ['Built seven AI review tools for the team', 'to flag duplicate code, accessibility issues, missing analytics, and inconsistencies between web and mobile.'],
+      ['Automated routine code checks with AI', 'so agents can flag issues before peer review.'],
     ],
   },
   {
