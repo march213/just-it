@@ -101,10 +101,11 @@ export const stories: Story[] = [
     title: 'Rolling out a feature',
     company: 'Dapper Labs',
     context: 'Release planning',
-    lead: 'When nobody reports a problem, I check how many people actually tried the feature.',
+    lead: 'Every day during a rollout, I check who’s tried the feature, where people drop off, and what they’re telling us.',
     blocks: [
-      'I picked up four projects that had stalled in internal testing. We needed a way to decide when to invite more people, so I proposed a rule the team adopted. We wait until at least half the test group has tried it.',
-      'I set up analytics and use a skill I wrote to build a dashboard and post daily updates. I read the feedback alongside the numbers, then recommend expanding access or explain what I’d fix first.',
+      'I set up analytics before launch. A skill I wrote builds the dashboard and posts a daily update for the team.',
+      'For the four rollouts I took on, I proposed that we wait until at least half the test group had tried the feature before inviting more people. The team adopted that rule.',
+      'Once we reach that point, I bring the team a recommendation on whether to expand access or what to fix first.',
     ],
   },
 ]
