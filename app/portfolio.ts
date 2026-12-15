@@ -55,7 +55,7 @@ export const highlights = [
   },
   {
     title: 'Leading projects',
-    text: 'I lead projects through launch, whether I start with a rough idea or a teammate’s prototype. On NBA Top Shot, we went from a designer’s 3D demo to our first group of collectors in three weeks.',
+    text: 'I lead several projects in parallel. While I’m working out what to build with one team, I might be taking another team’s prototype through launch.',
   },
   {
     title: 'After launch',
@@ -80,9 +80,9 @@ export const stories: Story[] = [
     label: 'Ownership',
     title: 'Picking up a project',
     context: 'NBA Top Shot',
-    lead: 'A designer on our team had a working 3D prototype for opening a pack of digital cards. Three weeks later, the first group of collectors was using it.',
+    lead: 'A designer on our team had prototyped a new way to open packs of digital cards in 3D. I took over engineering and led the rollout to collectors.',
     blocks: [
-      'I took over engineering and ran the rollout. On some phones, opening several packs in a row could crash the page. I limited how much memory the scene could use and unloaded older packs as you opened new ones.',
+      'On some phones, opening several packs in a row could crash the page. I limited how much memory the scene could use and unloaded older packs as you opened new ones.',
       'Once people started using it, I checked where they stopped and how often their phones had to switch to the simpler version.',
     ],
   },
