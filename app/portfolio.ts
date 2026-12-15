@@ -35,15 +35,15 @@ export const introduction: Story = {
   lead: 'I’m a senior software engineer at Dapper Labs and one of the founding engineers on our platform team.',
   blocks: [
     { parts: [
-      'The platform we built powers ',
+      'The platform we built powers the websites and React Native apps for ',
       { name: 'NBA Top Shot', href: 'https://nbatopshot.com/' },
       ', ',
       { name: 'NFL ALL DAY', href: 'https://nflallday.com/' },
-      ', ',
-      { name: 'Dapper Market', href: 'https://dapper.market/' },
-      ', ',
+      ', and ',
       { name: 'Disney Pinnacle', href: 'https://disneypinnacle.com/' },
-      ', and our React Native app.',
+      '. It also powers the ',
+      { name: 'Dapper Market', href: 'https://dapper.market/' },
+      ' website.',
     ] },
   ],
 }

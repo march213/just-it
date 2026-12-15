@@ -86,7 +86,7 @@ export const JOBS: Job[] = [
     role: 'Senior Software Engineer',
     dates: 'May 2022 – Present',
     bullets: [
-      ['Founding engineer on the platform team.', 'Built shared infrastructure for NBA Top Shot, NFL ALL DAY, Dapper Market, Disney Pinnacle, and a React Native app.'],
+      ['Founding engineer on the platform team.', 'Built the platform powering the websites and React Native apps for NBA Top Shot, NFL ALL DAY, and Disney Pinnacle, plus the Dapper Market website.'],
       ['Led the marketplace redesign', 'for NBA Top Shot and NFL ALL DAY, from early prototypes to a shared checkout system for web and mobile.'],
       ['Quadrupled first-time conversion', 'from roughly 0.4% to 1.6% by measuring where users left onboarding and simplifying those steps.'],
       ['Led four product rollouts', 'and established criteria the team adopted for expanding access. Automated daily reporting with AI so everyone at Dapper could track how each feature performed.'],
