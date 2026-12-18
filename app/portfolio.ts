@@ -69,10 +69,10 @@ export const stories: Story[] = [
     label: 'Ideas',
     title: 'Figuring out what to build',
     context: 'Prototyping',
-    lead: 'Even on a busy day, collecting cards online could feel like you were the only one there.',
+    lead: 'How could we make collecting digital cards feel less lonely?',
     blocks: [
-      'I built a prototype that let you see what other collectors were doing in real time. Once the team tried it, the conversation got specific.',
-      'Could you see who else was waiting in line for a release? What would it feel like to open a pack together?',
+      'You could be on the site at the same time as other collectors and never know it. I built a prototype that showed what other people were doing in real time.',
+      'Once the team tried it, we started talking about other ways to bring collectors together, like seeing who else was in line for a new release or opening a pack with a friend.',
     ],
   },
   {
