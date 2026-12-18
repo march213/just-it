@@ -1,0 +1,76 @@
+.resume {
+  max-width: 54rem;
+  margin: auto;
+  padding: 2rem 5vw 6rem;
+  box-sizing: content-box;
+  letter-spacing: -.02em;
+  line-height: 1.5;
+  color: #363633;
+}
+.resume h1, .resume h2, .resume strong, .resume dt {
+  font-weight: 600;
+  color: #191917;
+}
+.resume h1 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  letter-spacing: -.055em;
+  line-height: 1.05;
+}
+.role { margin-top: .5em; font-size: 1.15em; }
+.resume address {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3em 1.4em;
+  font-size: .9em;
+  margin-top: .65em;
+  font-style: normal;
+  color: var(--color-accent);
+}
+.resume a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.summary {
+  margin: 1.5em 0;
+  font-size: clamp(1.18rem, 2.3vw, 1.5rem);
+  letter-spacing: -.03em;
+  line-height: 1.36;
+  text-wrap: pretty;
+}
+.resume article, .resume dl {
+  border-top: 1px solid #d5d5ce;
+  padding: 1.6em 0;
+  break-inside: avoid;
+}
+.job {
+  display: flex;
+  align-items: baseline;
+  gap: 1em;
+  color: #575753;
+  font-size: .92em;
+}
+.job h2 { font-size: 1.5em; letter-spacing: -.04em; }
+.job span:last-child { margin-left: auto; }
+.resume ul { padding-left: 1.1em; list-style: disc; }
+.resume li { margin-top: .68em; text-wrap: pretty; }
+.resume li::marker { color: var(--color-accent); }
+.resume dl { display: grid; grid-template-columns: auto 1fr; gap: .65em 1.5em; font-size: .9em; }
+@media screen and (max-width: 700px) {
+  .job { display: grid; gap: .15em; }
+  .job span:last-child { margin-left: 0; }
+  .resume dl { display: block; }
+  .resume dt { margin-top: .8em; }
+}
+@media print {
+  .resume {
+    margin: 0;
+    padding: 0;
+    max-width: none;
+    font: 11pt/1.33 Helvetica, Arial, sans-serif;
+    letter-spacing: normal;
+  }
+  .resume h1 { font-size: 24pt; letter-spacing: -.035em; }
+  .role, .resume address { margin-top: 4pt; }
+  .summary { margin: 9pt 0; font-size: 11pt; letter-spacing: normal; line-height: 1.25; }
+  .resume article, .resume dl { padding: 9pt 0; }
+  .job h2 { font-size: 12pt; letter-spacing: normal; }
+  .resume li { margin-top: 4pt; }
+  .resume dl { gap: 3pt 10pt; padding-bottom: 0; }
+}
